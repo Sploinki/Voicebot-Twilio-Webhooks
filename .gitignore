@@ -1,0 +1,18 @@
+# Virtualenv
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Env and local overrides
+.env
+.env.*
+
+# Uvicorn reload artifacts
+*.pid
+
+# Editors
+.vscode/
+.idea/
